@@ -1,0 +1,32 @@
+sectionId;group;iconKey;bgClass;textClass;value;label
+data-kualitas;primary;star;bg-green-100;text-green-600;90%;Tingkat Pendidikan Menengah ke Atas
+data-kualitas;primary;document;bg-blue-100;text-blue-600;92%;Tingkat Melek Huruf
+data-kualitas;primary;check-circle;bg-red-100;text-red-600;88%;Cakupan Kesehatan
+data-kualitas;primary;home;bg-purple-100;text-purple-600;78%;Rumah Layak Huni
+data-kuantitas;primary;people;bg-blue-100;text-blue-600;5,793;Total Penduduk
+data-kuantitas;primary;user-card;bg-green-100;text-green-600;1,751;Kepala Keluarga
+data-kuantitas;primary;star;bg-yellow-100;text-yellow-600;7;RW atau Dusun
+data-kuantitas;primary;home;bg-orange-100;text-orange-600;37;RT
+data-kuantitas;secondary;male;bg-cyan-100;text-cyan-600;2,834;Penduduk Laki-laki
+data-kuantitas;secondary;female;bg-pink-100;text-pink-600;2,959;Penduduk Perempuan
+data-kuantitas;secondary;star;bg-purple-100;text-purple-600;2 km2;Luas Wilayah
+data-kuantitas;secondary;mountain;bg-emerald-100;text-emerald-600;3,421 mdpl;Ketinggian Wilayah
+data-mobilitas;primary;vehicle;bg-indigo-100;text-indigo-600;1,234;Kendaraan Bermotor
+data-mobilitas;primary;location;bg-teal-100;text-teal-600;456;Migrasi Masuk per tahun
+data-mobilitas;primary;location;bg-pink-100;text-pink-600;234;Migrasi Keluar per tahun
+data-mobilitas;primary;clock;bg-cyan-100;text-cyan-600;65%;Mobilitas Harian
+data-pembangunan;primary;female;bg-emerald-100;text-emerald-600;780;Wanita Kawin
+data-pembangunan;primary;check-circle;bg-rose-100;text-rose-600;20;PUS Hamil
+data-pembangunan;primary;check-circle;bg-violet-100;text-violet-600;366;PUS Peserta KB Modern
+data-pembangunan;primary;people;bg-amber-100;text-amber-600;143;Ikut BKB
+data-pembangunan;secondary;people;bg-indigo-100;text-indigo-600;312;Ikut BKR
+data-pembangunan;secondary;people;bg-teal-100;text-teal-600;174;Ikut BKL
+data-pembangunan;secondary;money;bg-lime-100;text-lime-600;69;Ikut UPPKS
+data-administrasi;primary;document-file;bg-blue-100;text-blue-600;96%;Kepemilikan KTP
+data-administrasi;primary;document;bg-green-100;text-green-600;94%;Kepemilikan KK
+data-administrasi;primary;check-circle;bg-purple-100;text-purple-600;89%;Kepemilikan Akta Kelahiran
+data-administrasi;primary;check-circle;bg-red-100;text-red-600;87%;Kepemilikan BPJS
+data-potensi;primary;star;bg-green-100;text-green-600;15;UMKM Aktif
+data-potensi;primary;people;bg-yellow-100;text-yellow-600;234;Balita 0-5 tahun
+data-potensi;primary;check-circle;bg-red-100;text-red-600;12;Kasus Stunting
+data-potensi;primary;check-circle;bg-orange-100;text-orange-600;95%;Cakupan Imunisasi

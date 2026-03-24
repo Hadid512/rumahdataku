@@ -1,0 +1,53 @@
+    <header class="fixed top-0 left-0 right-0 bg-blue-800 p-3 flex items-center z-40 shadow-lg transition-all duration-300">
+        <div class="container mx-auto flex items-center justify-between">
+            <div class="flex items-center">
+                <div id="logo-container" class="h-12 w-12 mr-4 rounded-full bg-white flex items-center justify-center shadow-md hover:rotate-12 transition-transform duration-300 overflow-hidden p-1">
+                    <img id="default-logo" class="w-full h-full object-contain" src="./assets/images/rumahdataku.jpeg" alt="Logo RumahDataku">
+                </div>
+                <div>
+                    <h1 class="text-blue-100 text-xl font-bold tracking-wider">Kelurahan Kapasa</h1>
+                    <p class="text-white text-sm opacity-80">Kecamatan Tamalanrea, Kota Makassar</p>
+                </div>
+            </div>
+            <!-- Hamburger Button --><button id="menu-toggle" class="md:hidden text-white text-2xl focus:outline-none hover:text-blue-200 transition-colors">
+     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+     </svg></button>
+            <!-- Navigation Menu -->
+            <nav id="nav-menu" class="hidden md:block">
+                <ul class="flex flex-col md:flex-row md:space-x-1 text-white items-center">
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 bg-blue-600 block text-center min-w-[80px]" href="#home">Home</a></li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 block text-center min-w-[120px]" href="#profil">Profil Kelurahan</a></li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 cursor-pointer flex items-center justify-center min-w-[130px]" id="data-menu-toggle"> Data Kelurahan 
+        <svg class="w-4 h-4 ml-1 transition-transform duration-200 group-hover:rotate-180" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg></a>
+                        <!-- Dropdown Menu -->
+                        <div id="data-dropdown" class="hidden absolute top-full left-0 mt-1 w-64 bg-white rounded-lg shadow-lg border border-gray-200 z-50">
+                            <div class="py-2"><a href="#data-kualitas" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Kualitas</a> <a href="#data-kuantitas" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Kuantitas</a>                                <a href="#data-mobilitas" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Mobilitas</a> <a href="#data-pembangunan" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Pembangunan Keluarga &amp; Perlindungan Sosial</a>                                <a href="#data-administrasi" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Cakupan Administrasi</a> <a href="#data-potensi" class="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Data Potensi Desa &amp; Stunting</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 block text-center min-w-[100px]" href="#peta">Peta Wilayah</a></li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 block text-center min-w-[80px]" href="#poktan">POKTAN</a></li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 block text-center min-w-[80px]" href="#layanan">Layanan</a></li>
+                    <li class="group relative"><a class="relative z-10 font-semibold nav-link px-3 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 block text-center min-w-[80px]" href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-blue-800 shadow-lg md:hidden">
+            <ul class="flex flex-col text-white p-4 space-y-2">
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300 bg-blue-600" href="#home">Home</a></li>
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300" href="#profil">Profil Kelurahan</a></li>
+                <li class="relative"><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300 cursor-pointer flex items-center justify-between" id="mobile-data-toggle"> Data Kelurahan 
+       <svg class="w-4 h-4 transition-transform duration-200" id="mobile-data-arrow" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+       </svg></a>
+                    <div id="mobile-data-submenu" class="hidden pl-4 space-y-1"><a href="#data-kualitas" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Kualitas</a> <a href="#data-kuantitas" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Kuantitas</a>                        <a href="#data-mobilitas" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Mobilitas</a> <a href="#data-pembangunan" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Pembangunan Keluarga</a>                        <a href="#data-administrasi" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Cakupan Administrasi</a> <a href="#data-potensi" class="block px-4 py-2 text-sm text-blue-200 hover:text-white hover:bg-blue-700 rounded transition-colors">Data Potensi Desa &amp; Stunting</a>
+                    </div>
+                </li>
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300" href="#peta">Peta Wilayah</a></li>
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300" href="#poktan">POKTAN</a></li>
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300" href="#layanan">Layanan</a></li>
+                <li><a class="block font-semibold px-4 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300" href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </header>

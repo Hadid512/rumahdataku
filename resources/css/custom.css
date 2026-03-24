@@ -1,0 +1,29 @@
+body {
+  box-sizing: border-box;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.7) 0%, rgba(59, 130, 246, 0.7) 50%, rgba(96, 165, 250, 0.7) 100%), url('../../assets/images/hero-background.jpg') center/cover;
+  background-attachment: fixed;
+}
+
+.card-shadow {
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+}
+
+.data-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.data-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.15);
+}
+
+.map-container {
+  background: linear-gradient(45deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+@view-transition {
+  navigation: auto;
+}
